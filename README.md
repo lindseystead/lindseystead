@@ -1,34 +1,57 @@
 # Lindsey D. Stead
 
-Full-stack software developer in British Columbia. I build TypeScript products on Postgres: schema, API, UI, tests, and deploy. When a model is in the product, code decides what is allowed to stick. I also ship the site, the CRM, and the automations as one system.
+Full-stack developer in British Columbia. I ship TypeScript products on Postgres — schema, API, UI, tests, and deploy — and the sites, CRM, and automations that feed them.
+
+**Through-line:** when a model is in the product, ordinary code decides what is allowed to stick. Claims need sources. Drafts need a person.
+
+Open to full-time and contract work. Reach me through [GitHub](https://github.com/lindseystead).
+
+---
 
 ## Selected work
 
-### [CivilProposal](https://www.civilproposal.com)
-React, Vite, Express, Drizzle, Postgres, and Stripe. Deployed on Fly in Toronto, with Supabase in Montreal. Municipal and climate datasets are resolved in code, and each claim stores its source. OpenAI drafts proposal sections for a person to review.
+### [CivilProposal](https://www.civilproposal.com) — municipal proposal software
+Operators assemble proposals from municipal and climate data. Dataset resolvers run in code; every claim stores its source. OpenAI drafts sections for human review. Stripe handles billing.
 
-### [HelpKelowna](https://www.helpkelowna.com)
-React, Express, Drizzle, and Postgres. A verification job keeps a claim only when the quoted sentence is on the page. Rejected claims go to a change log.
+`React` · `Vite` · `Express` · `Drizzle` · `Postgres` · `Stripe` · Fly (Toronto) + Supabase (Montreal)
 
-### [PDF Autofiller](https://github.com/lindseystead/ai-pdf-autofiller)
-Python, FastAPI, and Docker. Fills AcroForm PDFs from JSON using field aliases. The model stays off unless an API key is set. [Playground](https://lindseystead.github.io/ai-pdf-autofiller/)
+### [HelpKelowna](https://www.helpkelowna.com) — community resource directory
+People find local services without trusting an unverified scrape. A verification job keeps a claim only when the quoted sentence is on the page; rejected claims go to a change log, not the live record.
 
-### [Food bank check-in](https://github.com/lindseystead/foodbank-checkin-system)
-Kiosk and staff dashboard in seven languages. The API is not in this repository. [Demo](https://foodbank-checkin-tan.vercel.app/)
+`React` · `Express` · `Drizzle` · `Postgres`
 
-## Automation
+### [PDF Autofiller](https://github.com/lindseystead/ai-pdf-autofiller) — fill AcroForm PDFs from JSON
+Library, CLI, and self-hosted API. Deterministic field aliases first; the model path stays off unless an API key is set. CI enforces coverage. [Playground](https://lindseystead.github.io/ai-pdf-autofiller/)
 
-n8n workflows, GoHighLevel pipelines, and inbound voice agents (Vapi) that book, reschedule, and capture leads. WordPress and React sites feed the CRM. A person signs off when a draft could hurt someone.
+`Python` · `FastAPI` · `Docker` · 16★
 
-Tools: n8n, GoHighLevel, Vapi, WordPress, React, Next.js, Node.js, Python, FastAPI, Stripe, Twilio, HubSpot.
+### [Food bank check-in](https://github.com/lindseystead/foodbank-checkin-system) — day-of kiosk + staff dashboard
+Seven-language kiosk and staff UI for appointment check-in. Public repo is the front end; API and migrations stay private. [Demo](https://foodbank-checkin-tan.vercel.app/)
+
+`TypeScript` · `React` · `Vite`
+
+---
+
+## Automation systems
+
+I wire WordPress and React sites into GoHighLevel, n8n, and inbound voice (Vapi) so leads book, reschedule, and land in the CRM without a human retyping them. A person signs off when a draft could hurt someone.
+
+`n8n` · `GoHighLevel` · `Vapi` · `Twilio` · `HubSpot` · `WordPress` · `Next.js`
+
+---
 
 ## Open source
 
 - [Memori #231](https://github.com/MemoriLabs/Memori/pull/231) — merged fix for multi-turn conversation ingestion on Azure OpenAI
-- [openapi-typescript #2537](https://github.com/openapi-ts/openapi-typescript/pull/2537) and [Trigger.dev #2680](https://github.com/triggerdotdev/trigger.dev/pull/2680)
+- Docs: [openapi-typescript #2537](https://github.com/openapi-ts/openapi-typescript/pull/2537) · [Trigger.dev #2680](https://github.com/triggerdotdev/trigger.dev/pull/2680)
+
+---
 
 ## Stack
 
-TypeScript · React · Next.js · Node.js · PostgreSQL · Drizzle · Zod · Supabase · Stripe · Docker · GitHub Actions · Vitest · Playwright · n8n
-
-Python and FastAPI on PDF Autofiller. One React Native app, built with Expo.
+| Area | Tools |
+|------|--------|
+| Product | TypeScript, React, Next.js, Node.js, Zod, Vitest, Playwright |
+| Data | PostgreSQL, Drizzle, Supabase |
+| Ship | Docker, GitHub Actions, Stripe |
+| Also | Python, FastAPI · one React Native app (Expo) |
