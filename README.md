@@ -1,57 +1,77 @@
 # Lindsey D. Stead
 
-Full-stack developer in British Columbia. I ship TypeScript products on Postgres — schema, API, UI, tests, and deploy — and the sites, CRM, and automations that feed them.
+I build software that has to be right in public.
 
-**Through-line:** when a model is in the product, ordinary code decides what is allowed to stick. Claims need sources. Drafts need a person.
+Site intelligence for land development. A community directory people rely on when they need help. A food-bank kiosk that has to work in seven languages for a vulnerable population. Contractor sites, CRMs, and voice agents that book real appointments.
 
-Open to full-time and contract work. Reach me through [GitHub](https://github.com/lindseystead).
+**The pattern:** I own the product end to end — schema, API, UI, tests, deploy, and the automations around it. When AI is involved, it drafts. Deterministic code and a person decide what enters the record.
 
----
-
-## Selected work
-
-### [CivilProposal](https://www.civilproposal.com) — municipal proposal software
-Operators assemble proposals from municipal and climate data. Dataset resolvers run in code; every claim stores its source. OpenAI drafts sections for human review. Stripe handles billing.
-
-`React` · `Vite` · `Express` · `Drizzle` · `Postgres` · `Stripe` · Fly (Toronto) + Supabase (Montreal)
-
-### [HelpKelowna](https://www.helpkelowna.com) — community resource directory
-People find local services without trusting an unverified scrape. A verification job keeps a claim only when the quoted sentence is on the page; rejected claims go to a change log, not the live record.
-
-`React` · `Express` · `Drizzle` · `Postgres`
-
-### [PDF Autofiller](https://github.com/lindseystead/ai-pdf-autofiller) — fill AcroForm PDFs from JSON
-Library, CLI, and self-hosted API. Deterministic field aliases first; the model path stays off unless an API key is set. CI enforces coverage. [Playground](https://lindseystead.github.io/ai-pdf-autofiller/)
-
-`Python` · `FastAPI` · `Docker` · 16★
-
-### [Food bank check-in](https://github.com/lindseystead/foodbank-checkin-system) — day-of kiosk + staff dashboard
-Seven-language kiosk and staff UI for appointment check-in. Public repo is the front end; API and migrations stay private. [Demo](https://foodbank-checkin-tan.vercel.app/)
-
-`TypeScript` · `React` · `Vite`
+Founder of [Lifesaver Technology](https://www.helpkelowna.com). Based in British Columbia. [LinkedIn](https://linkedin.com/in/lindseystead) · [GitHub](https://github.com/lindseystead)
 
 ---
 
-## Automation systems
+## Why teams hire me
 
-I wire WordPress and React sites into GoHighLevel, n8n, and inbound voice (Vapi) so leads book, reschedule, and land in the CRM without a human retyping them. A person signs off when a draft could hurt someone.
+Most “AI features” are a prompt with a UI. That is not what I ship.
 
-`n8n` · `GoHighLevel` · `Vapi` · `Twilio` · `HubSpot` · `WordPress` · `Next.js`
+I build systems where a wrong answer costs money, trust, or someone’s access to care — so the architecture assumes the model can be wrong. Claims need sources. Scraped facts get verified against the page. Drafts wait for a human. Failed data sources show up as gaps, not invented certainty.
+
+If you need someone who can take a messy domain, design the data model, ship the product, and keep AI on a leash — that is the work.
+
+---
+
+## Products I built and run
+
+### [CivilProposal](https://www.civilproposal.com) — site intelligence + proposal software for Canadian civil engineering
+An address becomes a sourced site report from federal, provincial, and municipal open data. Zoning, servicing, hazards, environment — each finding keeps its publisher and date. Gaps stay gaps. Engineering firms use that report to scope services, set a fee, and generate an editable proposal draft for human review before it goes out.
+
+Full stack I own: React, Express, Drizzle, Postgres, Stripe, Fly + Supabase, CI that includes schema and RLS checks.
+
+### [HelpKelowna](https://www.helpkelowna.com) — free community resource directory (Kelowna region)
+Residents find food, housing, health, and support services without gambling on an unverified scrape. A verification pipeline (site checks, Places, outreach, curator review) only keeps a claim when the quoted evidence is still on the page. Rejects go to a change log — not quietly into the live directory.
+
+Built and operated under Lifesaver Technology. React, Express, Drizzle, Postgres.
+
+### [Food bank check-in](https://github.com/lindseystead/foodbank-checkin-system) — day-of operations for ~130 visits
+Replaced paper lists at a not-for-profit food bank front desk. Multilingual kiosk (7 languages), staff dashboard, Link2Feed CSV import, short retention for day-of appointment rows. Designed for PII, large touch targets, and a desk that cannot afford downtime.
+
+[Kiosk demo](https://foodbank-checkin-tan.vercel.app/) · [Staff demo](https://foodbank-checkin.vercel.app/login) (`admin@example.com` / `testing123`)
+
+### [PDF Autofiller](https://github.com/lindseystead/ai-pdf-autofiller) — open-source document automation
+Fill AcroForm PDFs from JSON as a library, CLI, or self-hosted API. Deterministic field aliases first; optional AI stays off unless you turn it on. Built for n8n/Zapier and apps that need a fill report, not a black box.
+
+16★ · [Playground](https://lindseystead.github.io/ai-pdf-autofiller/) · Python, FastAPI, Docker
+
+---
+
+## Also in the shop
+
+**Service-business systems** — WordPress/React sites wired into GoHighLevel, n8n, Twilio, and Vapi voice agents so leads book and land in the CRM without retyping. A person signs off when a draft could hurt someone.
+
+**Operator** — paste a customer request; the system classifies it, checks business facts, retrieves the company’s own docs, and proposes a grounded reply. Consequential actions wait for a human.
+
+**FillOnce** — privacy-first form autofill (encrypted browser vault, mapping review, PDF/DOCX) for people tired of retyping the same details.
 
 ---
 
 ## Open source
 
 - [Memori #231](https://github.com/MemoriLabs/Memori/pull/231) — merged fix for multi-turn conversation ingestion on Azure OpenAI
-- Docs: [openapi-typescript #2537](https://github.com/openapi-ts/openapi-typescript/pull/2537) · [Trigger.dev #2680](https://github.com/triggerdotdev/trigger.dev/pull/2680)
+- [openapi-typescript #2537](https://github.com/openapi-ts/openapi-typescript/pull/2537) · [Trigger.dev #2680](https://github.com/triggerdotdev/trigger.dev/pull/2680)
 
 ---
 
-## Stack
+## Stack I ship with
 
-| Area | Tools |
-|------|--------|
-| Product | TypeScript, React, Next.js, Node.js, Zod, Vitest, Playwright |
-| Data | PostgreSQL, Drizzle, Supabase |
-| Ship | Docker, GitHub Actions, Stripe |
-| Also | Python, FastAPI · one React Native app (Expo) |
+**Product** — TypeScript, React, Next.js, Node, Zod, Vitest, Playwright  
+**Data** — PostgreSQL, Drizzle, Supabase  
+**Ship** — Docker, GitHub Actions, Stripe, Fly, Railway  
+**Also** — Python / FastAPI · React Native (Expo) · n8n · GoHighLevel · Vapi
+
+---
+
+## Background
+
+Computing Science, Health Science, and Psychology — which is why privacy, accessibility, evidence, and human risk show up in the architecture, not as an afterthought.
+
+Open to full-time roles and selective contract work. Best contact: [LinkedIn](https://linkedin.com/in/lindseystead).
